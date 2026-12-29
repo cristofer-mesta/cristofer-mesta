@@ -1,12 +1,49 @@
+<div align="center">
+
 # Cristofer Jesús Mesta Martínez
 
-Estudiante de Licenciatura en Sistemas Computacionales en Ciudad Lerdo, Durango. Busco prácticas profesionales en La Laguna, con interés principal en **soporte TI y sistemas**, además de desarrollo web y bases de datos.
+### Estudiante de Lic. en Sistemas Computacionales
+**Soporte TI · Desarrollo web · Bases de datos**
+
+Ciudad Lerdo, Durango, México · Busco prácticas profesionales en La Laguna
+
+</div>
+
+---
+
+## Sobre mí
+
+Estudiante de Licenciatura en Sistemas Computacionales con interés principal en **soporte TI y sistemas**, además de desarrollo web y bases de datos. Me gusta diagnosticar problemas, dejar equipos funcionando y construir herramientas web sencillas y útiles.
+
+## Tecnologías y herramientas
+
+**Soporte TI**
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+
+**Desarrollo web**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Programación y datos**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+
+**Herramientas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Lo que sé hacer
 
 - **Soporte TI:** Windows, Office, impresoras, cuentas y correo, red y wifi básico, armado y diagnóstico de PC.
 - **Desarrollo web:** HTML intermedio; CSS y JavaScript básicos, en aprendizaje continuo.
-- **Programación y datos:** C# académico cercano a intermedio y SQL intermedio.
+- **Programación y datos:** C# académico cercano a intermedio, SQL intermedio y PHP en proyectos académicos.
 - **Herramientas:** Git y GitHub básicos.
 
 ## Proyectos
