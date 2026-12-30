@@ -49,6 +49,7 @@ Estudiante de Licenciatura en Sistemas Computacionales con interés principal en
 ## Proyectos
 
 - [Sistema de tickets](https://github.com/cristofer-mesta/sistema_tickets): proyecto académico en equipo para registrar, asignar y dar seguimiento a tickets de soporte técnico. Backend en PHP y base de datos SQL.
+- [sistema-solicitudes-reparacion](https://github.com/cristofer-mesta/sistema-solicitudes-reparacion): sitio web con catálogo y cotizador que envía resumen a WhatsApp, Next.js/TypeScript/Tailwind, demo [cris-taller.vercel.app](https://cris-taller.vercel.app).
 - [Mi blog personal](https://github.com/cristofer-mesta/mi-blog-personal): sitio personal construido con HTML, CSS y JavaScript para practicar estructura web, galería, multimedia y diseño responsivo.
 
 ## Contacto
