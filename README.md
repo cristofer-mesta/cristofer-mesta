@@ -13,7 +13,9 @@ Ciudad Lerdo, Durango, México · Busco prácticas profesionales en La Laguna
 
 ## Sobre mí
 
-Estudiante de Licenciatura en Sistemas Computacionales con interés principal en **soporte TI y sistemas**, además de desarrollo web y bases de datos. Me gusta diagnosticar problemas, dejar equipos funcionando y construir herramientas web sencillas y útiles.
+Estudiante de Licenciatura en Sistemas Computacionales (7.º cuatrimestre, turno nocturno, promedio 9.56) con interés principal en **soporte TI y sistemas**, además de desarrollo web y bases de datos. Me gusta diagnosticar problemas, dejar equipos funcionando y construir herramientas web sencillas y útiles.
+
+Disponibilidad para prácticas presenciales o híbridas en Lerdo, Gómez Palacio y Torreón, en horario diurno (clases de 18:00 a 21:00).
 
 ## Tecnologías y herramientas
 
@@ -43,14 +45,14 @@ Estudiante de Licenciatura en Sistemas Computacionales con interés principal en
 
 - **Soporte TI:** Windows, Office, impresoras, cuentas y correo, red y wifi básico, armado y diagnóstico de PC.
 - **Desarrollo web:** HTML intermedio; CSS y JavaScript básicos, en aprendizaje continuo.
-- **Programación y datos:** C# académico cercano a intermedio, SQL intermedio y PHP en proyectos académicos.
+- **Programación y datos:** C# académico cercano a intermedio, SQL intermedio y PHP básico académico.
 - **Herramientas:** Git y GitHub básicos.
 
 ## Proyectos
 
-- [Sistema de tickets](https://github.com/cristofer-mesta/sistema_tickets): proyecto académico en equipo para registrar, asignar y dar seguimiento a tickets de soporte técnico. Backend en PHP y base de datos SQL.
-- [sistema-solicitudes-reparacion](https://github.com/cristofer-mesta/sistema-solicitudes-reparacion): sitio web con catálogo y cotizador que envía resumen a WhatsApp, Next.js/TypeScript/Tailwind, demo [cris-taller.vercel.app](https://cris-taller.vercel.app).
-- [Mi blog personal](https://github.com/cristofer-mesta/mi-blog-personal): sitio personal construido con HTML, CSS y JavaScript para practicar estructura web, galería, multimedia y diseño responsivo.
+- [Sistema de Tickets de Soporte Técnico](https://github.com/cristofer-mesta/sistema-tickets-soporte): proyecto académico en equipo para registrar clientes y solicitudes de soporte con seguimiento por estados, objetivos y autenticación por roles. Backend PHP 8 y base de datos MySQL completos en el repositorio; [demo interactiva en Vercel](https://sistema-tickets-soporte-iota.vercel.app/) con datos simulados.
+- [Sistema de Solicitudes de Reparación](https://github.com/cristofer-mesta/sistema-solicitudes-reparacion): sitio web desplegado con catálogo de servicios, paquetes y cotizador que envía el resumen a WhatsApp. Tecnologías del proyecto: Next.js, TypeScript y Tailwind CSS; sin login ni base de datos, con contenido y precios de ejemplo. Demo: [cris-taller.vercel.app](https://cris-taller.vercel.app).
+- [Blog personal](https://github.com/cristofer-mesta/blog-personal): sitio personal construido con HTML, CSS y JavaScript para practicar estructura web, galería, multimedia y diseño responsivo.
 
 ## Contacto
 
